@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Minhas Anotações</title>
+</head>
+<body>
+    <header>
+
+        <div class="logo">
+            <img src="agenda.png" alt="agenda" width="120px" height="120px">
+            <h1>Sistema de Anotações</h1>
+        </div>
+
+    </header>
+
+    <main>
+        <div class="container">
+
+            <h1>✏️ Anotações</h1>
+
+            <textarea type="text" id="inputAnotacao" placeholder="Digite sua anotação aqui..."></textarea>
+
+            <button onclick="adicionarAnotacao()">
+                Salvar
+            </button>
+
+        </div>
+
+        <div class="container">
+
+            <div id="listaAnotacoes"></div>
+        </div>
+    </main>
+
+
+    <footer>
+        <h3>© 2026 Sistema de Anotações – Projeto acadêmico </h3>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
